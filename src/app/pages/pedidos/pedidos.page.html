@@ -1,0 +1,54 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>Pedidos</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <div class="pedidos-container">
+    <h2>Mis Pedidos</h2>
+
+    <ion-card *ngFor="let pedido of pedidos">
+      <ion-card-header>
+
+        <!-- Contenedor para título + badge alineados en una fila -->
+        <div class="header-row">
+          <ion-card-title class="titulo-pedido">
+            Pedido – {{ pedido.tipoEntrega | titlecase }}
+          </ion-card-title>
+
+          <div class="estado-badge pending">
+            Pendiente
+          </div>
+        </div>
+
+        <ion-card-subtitle>
+          {{ pedido.fecha.toDate() | date:'dd/MM/yyyy HH:mm' }}
+        </ion-card-subtitle>
+
+      </ion-card-header>
+
+      <ion-card-content>
+
+        <div class="top-left-box">
+          <img src='../../../assets/ubicacion.jpg' class="map-img" />
+        </div>
+
+
+        <strong>Total:</strong> S/{{ pedido.total }}<br>
+        <strong>Dirección:</strong> {{ pedido.direccion }}<br><br>
+
+        <strong>Productos:</strong>
+        <ul>
+          <li *ngFor="let p of pedido.productos">
+            {{ p.nombre }} x{{ p.cantidad }}
+          </li>
+        </ul>
+
+      </ion-card-content>
+    </ion-card>
+
+  </div>
+
+</ion-content>

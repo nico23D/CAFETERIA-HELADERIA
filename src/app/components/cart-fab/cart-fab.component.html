@@ -1,0 +1,14 @@
+<!-- FAB flotante -->
+<div class="fab" (click)="toggle()">
+  🛒 <span class="badge" *ngIf="total">{{ total }}</span>
+</div>
+
+<!-- BACKDROP para cerrar al hacer clic afuera -->
+<div *ngIf="abierto" class="carrito-backdrop" (click)="toggle()"></div>
+
+<!-- CARRITO superpuesto -->
+<app-carrito
+  *ngIf="abierto"
+  class="carrito-overlay"
+  (click)="$event.stopPropagation()">
+</app-carrito>

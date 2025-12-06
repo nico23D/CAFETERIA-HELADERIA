@@ -1,0 +1,91 @@
+/* ===== SEGMENTO DE CATEGORÍAS ===== */
+.categoria-segment {
+  margin-bottom: 14px;
+
+  ion-segment-button {
+    --indicator-color: var(--ion-color-primary);
+    font-weight: 600;
+    font-size: 0.85rem;
+  }
+}
+
+/* ===== GRID DE PRODUCTOS ===== */
+.productos-grid {
+  padding-bottom: 20px;
+}
+
+.producto-col {
+  padding: 6px;
+}
+
+/* ===== CARD DEL PRODUCTO ===== */
+.producto-card {
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  background: #1f1f1f;
+  border: 1px solid #333;
+  transition: transform .18s ease;
+
+  &:active {
+    transform: scale(0.97);
+  }
+}
+
+/* ===== IMAGEN ===== */
+.img-container {
+  width: 100%;
+  height: 120px;
+  overflow: hidden;
+}
+
+.producto-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ===== TEXTOS ===== */
+.prod-titulo {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.prod-precio {
+  font-size: 0.9rem;
+  color: #00d46a;
+  font-weight: 600;
+}
+
+.prod-desc {
+  font-size: 0.75rem;
+  color: #cfcfcf;
+  margin-bottom: 10px;
+  min-height: 32px; /* para mantener altura pareja */
+}
+
+/* ===== BOTÓN ===== */
+.btn-add {
+  --background: var(--ion-color-primary);
+  --border-radius: 8px;
+  font-weight: bold;
+  color: #fff;
+}
+.categoria-segment {
+  ion-segment-button {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 8px 0;
+
+    ion-icon {
+      font-size: 20px;
+    }
+
+    ion-label {
+      font-size: 0.75rem;
+      font-weight: 600;
+    }
+  }
+}

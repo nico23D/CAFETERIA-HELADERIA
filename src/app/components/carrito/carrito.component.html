@@ -1,0 +1,45 @@
+<ion-card *ngIf="cartItems.length" class="carrito-card">
+
+  <ion-card-header class="header-carrito">
+    <ion-icon name="trash-outline" class="icon-vaciar" (click)="vaciar()"></ion-icon>
+    <div class="titulo">Carrito ({{ totalItems }})</div>
+  </ion-card-header>
+
+  <ion-card-content class="carrito-contenido">
+
+    <ion-list class="carrito-lista">
+      <ion-item *ngFor="let p of cartItems; let i = index">
+        <ion-label>
+          {{ p.nombre }} x{{ p.cantidad }} — S/{{ p.precio }}
+        </ion-label>
+        <ion-icon name="close-outline" class="icon-quitar" (click)="quitar(i)"></ion-icon>
+      </ion-item>
+    </ion-list>
+
+    <!-- Selector de entrega -->
+    <div class="tipo-entrega">
+      <div
+        class="opcion"
+        [class.selected]="tipoEntrega === 'local'"
+        (click)="setTipoEntrega('local')">
+        Local
+      </div>
+
+      <div
+        class="opcion"
+        [class.selected]="tipoEntrega === 'delivery'"
+        (click)="setTipoEntrega('delivery')">
+        Delivery
+      </div>
+    </div>
+     <ion-button expand="block" color="success" (click)="confirmarPedido()">
+    Confirmar Pedido S/{{ total }}
+  </ion-button>
+
+  </ion-card-content>
+  
+</ion-card>
+<!-- BOTÓN FLOTANTE SIEMPRE VISIBLE -->
+
+ 
+

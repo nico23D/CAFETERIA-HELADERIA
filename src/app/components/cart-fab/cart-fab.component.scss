@@ -1,0 +1,47 @@
+/* FAB */
+.fab {
+  position: fixed;
+  right: 18px;
+  bottom: 80px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #3880ff;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  box-shadow: 0 6px 12px rgba(0,0,0,.2);
+  cursor: pointer;
+}
+
+.badge {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  background: red;
+  padding: 2px 6px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+/* BACKDROP OSCURO */
+.carrito-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.45);
+  backdrop-filter: blur(2px);
+  z-index: 9997;
+}
+
+/* PANEL DEL CARRITO */
+.carrito-overlay {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  max-height: 80vh;
+  z-index: 9998;
+  padding: 0 16px 16px;
+}

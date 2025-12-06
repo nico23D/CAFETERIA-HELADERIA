@@ -1,0 +1,66 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>Perfil</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+
+  <!-- AVATAR -->
+  <div class="perfil-avatar">
+    <ion-avatar>
+      <img src="../../../assets/logo.png" />
+    </ion-avatar>
+  </div>
+
+  <!-- NOMBRE Y EMAIL -->
+  <div class="perfil-info">
+    <h2>{{ nombre }}</h2>
+    <p>{{ email }}</p>
+  </div>
+
+  <!-- FORMULARIO DE EDICIÓN (inputs nativos) -->
+  <!-- FORMULARIO DE EDICIÓN (inputs nativos mejorados) -->
+<div class="perfil-card" *ngIf="editando">
+
+  <!-- Label arriba del input -->
+  <label class="perfil-label">Nombre</label>
+  <input 
+    class="perfil-input" 
+    type="text" 
+    [(ngModel)]="nuevoNombre" 
+    placeholder="Escribe el nuevo nombre" 
+  />
+
+  <label class="perfil-label">Email</label>
+  <input 
+    class="perfil-input" 
+    type="email" 
+    [value]="email" 
+    readonly 
+    placeholder="Correo electrónico" 
+  />
+
+  <button class="perfil-button guardar" (click)="guardarCambios()">
+    Guardar
+  </button>
+  <button class="perfil-button cancelar" (click)="cancelarEdicion()">
+    Cancelar
+  </button>
+</div>
+
+
+  <!-- BOTONES PRINCIPALES -->
+  <div class="perfil-botones" *ngIf="!editando">
+    <ion-button color="primary" (click)="editarPerfil()">
+      <ion-icon name="create-outline" slot="start"></ion-icon>
+      Editar Nombre
+    </ion-button>
+
+    <ion-button color="danger" (click)="cerrarSesion()">
+      <ion-icon name="log-out-outline" slot="start"></ion-icon>
+      Cerrar Sesión
+    </ion-button>
+  </div>
+
+</ion-content>

@@ -1,0 +1,21 @@
+.custom-tab-bar {
+  --background: #000;      /* Fondo negro */
+  --color: #fff;           /* Color de los labels inactivos */
+  --color-selected: #fff;  /* Color de labels activos */
+  --indicator-color: #fff; /* Si hay indicador */
+}
+
+.tab-icon {
+  font-size: 24px;
+  color: #fff;
+  display: block;
+  margin: 0 auto;
+}
+
+.tab-label {
+  font-size: 12px;
+  color: #fff;
+  display: block;
+  text-align: center;
+  margin-top: 2px;
+}

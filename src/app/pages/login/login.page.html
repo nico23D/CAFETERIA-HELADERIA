@@ -1,0 +1,35 @@
+<ion-header translucent>
+  <ion-toolbar>
+    <ion-title>Bienvenido</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="login-screen">
+
+  <div class="login-card">
+
+    <!-- Ilustración -->
+    <div class="login-illustration">
+      <img src="../../../assets/login.png" alt="Login Illustration">
+    </div>
+
+    <!-- Formulario -->
+    <form class="login-form" (ngSubmit)="login()">
+
+      <h2 class="login-title">Iniciar sesión</h2>
+
+      <!-- Inputs nativos -->
+      <input class="login-input" type="email" placeholder="Correo electrónico" [(ngModel)]="email" name="email" required />
+      <input class="login-input" type="password" placeholder="Contraseña" [(ngModel)]="password" name="password" required />
+
+      <button class="login-button" type="submit">Ingresar</button>
+
+      <p class="login-footer">
+        ¿No tienes cuenta? <span (click)="irRegistro()">Regístrate</span>
+      </p>
+
+    </form>
+
+  </div>
+
+</ion-content>

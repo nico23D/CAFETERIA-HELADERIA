@@ -1,0 +1,29 @@
+<!-- Router-outlet carga páginas hijas -->
+<ion-router-outlet></ion-router-outlet>
+
+<ion-tabs>
+
+  <!-- Tab bar siempre abajo -->
+  <ion-tab-bar slot="bottom" class="custom-tab-bar">
+    <ion-tab-button tab="home" routerLink="/tabs/home">
+      <ion-icon name="home-outline" class="tab-icon"></ion-icon>
+      <ion-label class="tab-label">Inicio</ion-label>
+    </ion-tab-button>
+
+    <ion-tab-button tab="catalogo" routerLink="/tabs/catalogo">
+      <ion-icon name="grid-outline" class="tab-icon"></ion-icon>
+      <ion-label class="tab-label">Catálogo</ion-label>
+    </ion-tab-button>
+
+    <ion-tab-button tab="pedidos" routerLink="/tabs/pedidos">
+      <ion-icon name="list-outline" class="tab-icon"></ion-icon>
+      <ion-label class="tab-label">Pedidos</ion-label>
+    </ion-tab-button>
+
+    <ion-tab-button tab="perfil" routerLink="/tabs/perfil">
+      <ion-icon name="person-outline" class="tab-icon"></ion-icon>
+      <ion-label class="tab-label">Perfil</ion-label>
+    </ion-tab-button>
+  </ion-tab-bar>
+
+</ion-tabs>

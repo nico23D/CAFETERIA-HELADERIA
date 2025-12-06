@@ -1,0 +1,110 @@
+.login-screen {
+  padding-top: 50px;
+  padding-left: 15px;
+  padding-right: 15px;
+  background: linear-gradient(160deg, #1c1c1c, #2c3e50);
+  font-family: 'Poppins', sans-serif;
+  min-height: 100%;
+}
+
+/* Card */
+.login-card {
+  width: 100%;
+  max-width: 500px;
+  background: #090e07; 
+  border-radius: 28px;
+  padding: 35px 25px;
+  box-shadow: 0 12px 35px rgba(0,0,0,0.35);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: fadeSlide 0.7s forwards;
+}
+
+/* Animación */
+@keyframes fadeSlide {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Ilustración */
+.login-illustration { 
+  margin-bottom: 20px;
+  pointer-events: none;
+}
+
+.login-illustration img {
+  width: 100%;
+  max-width: 180px;
+  border-radius: 120px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+  transition: transform 0.3s ease;
+}
+
+/* Título */
+.login-title {
+  font-size: 1.8rem;
+  text-align: center;
+  font-weight: 600;
+  color: #f2f2f2;
+  margin-bottom: 15px;
+}
+
+/* Inputs nativos */
+.login-input {
+  width: 100%;
+  padding: 15px 20px;
+  border-radius: 15px;
+  border: 1px solid #555;
+  background: #080808;
+  color: #f3f5f7;
+  font-size: 1rem;
+  outline: none;
+  margin-bottom: 15px;
+  transition: all 0.3s ease;
+}
+
+.login-input:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 10px rgba(52,152,219,0.5);
+}
+
+/* Botón */
+.login-button {
+  width: 100%;
+  height: 50px;
+  font-size: 1.15rem;
+  font-weight: 600;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #ff6a00, #ee0979);  
+  color: #f8f3f3;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.35);
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+}
+
+/* Footer */
+.login-footer {
+  margin-top: 15px;
+  text-align: center;
+  color: #ecf0f1;
+  font-size: 0.95rem;
+}
+
+.login-footer span {
+  cursor: pointer;
+  color: #f39c12;
+  font-weight: 600;
+  text-decoration: underline;
+  transition: color 0.2s ease;
+}
+
+.login-footer span:hover { color: #f1c40f; }
+
+/* Responsive */
+@media (max-width: 480px) {
+  .login-card { padding: 25px 20px; }
+  .login-illustration { width: 120px; }
+  .login-input, .login-button { height: 45px; font-size: 1rem; }
+}

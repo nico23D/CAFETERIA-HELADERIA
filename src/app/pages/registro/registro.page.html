@@ -1,0 +1,30 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Registro</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="register-screen">
+
+  <div class="register-card">
+
+  <h2 class="register-title">Crear cuenta</h2>
+
+  <!-- Inputs nativos -->
+  <input class="register-input" type="text" [(ngModel)]="nombre" name="nombre" placeholder="Nombre" required />
+  
+  <input class="register-input" type="email" [(ngModel)]="email" name="email" placeholder="Email" required />
+  
+  <input class="register-input" type="password" [(ngModel)]="password" name="password" placeholder="Contraseña" required />
+
+  <button class="register-button" (click)="registrar()">Crear cuenta</button>
+
+  <p class="register-footer">
+    ¿Ya tienes cuenta? 
+    <span (click)="irLogin()">Inicia sesión</span>
+  </p>
+
+</div>
+
+
+</ion-content>

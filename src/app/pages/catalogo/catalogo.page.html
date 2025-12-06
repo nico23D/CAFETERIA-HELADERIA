@@ -1,0 +1,62 @@
+<ion-segment
+  (ionChange)="onCategoriaChange($event)"
+  [value]="categoria"
+  color="primary"
+  class="categoria-segment"
+>
+
+  <ion-segment-button value="helados">
+    <ion-icon name="ice-cream-outline"></ion-icon>
+    <ion-label>Helados</ion-label>
+  </ion-segment-button>
+
+  <ion-segment-button value="cafes">
+    <ion-icon name="cafe-outline"></ion-icon>
+    <ion-label>Cafés</ion-label>
+  </ion-segment-button>
+
+  <ion-segment-button value="postres">
+    <ion-icon name="pizza-outline"></ion-icon>
+    <ion-label>Postres</ion-label>
+  </ion-segment-button>
+
+</ion-segment>
+
+
+<ion-grid class="productos-grid">
+  <ion-row>
+    <ion-col size="6" *ngFor="let item of productos" class="producto-col">
+      <ion-card class="producto-card">
+
+        <div class="img-container">
+          <img [src]="item.imagen" alt="Producto" class="producto-img" />
+        </div>
+
+        <ion-card-header>
+          <ion-card-title class="prod-titulo">
+            {{ item.nombre }}
+          </ion-card-title>
+
+          <ion-card-subtitle class="prod-precio">
+            S/ {{ item.precio }}
+          </ion-card-subtitle>
+        </ion-card-header>
+
+        <ion-card-content class="prod-content">
+          <p class="prod-desc">{{ item.descripcion }}</p>
+
+          <ion-button
+            size="small"
+            expand="block"
+            class="btn-add"
+            (click)="agregar(item)">
+            Añadir
+          </ion-button>
+        </ion-card-content>
+
+      </ion-card>
+    </ion-col>
+  </ion-row>
+</ion-grid>
+
+<app-cart-fab></app-cart-fab>
